@@ -13,6 +13,8 @@ services:
 
   app:
     build: .
+    deploy:
+      replicas: 2
     environment:
       DATABASE_URL: postgresql://postgres:postgres@db:5432/postgres
     depends_on:
